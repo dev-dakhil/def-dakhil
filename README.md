@@ -6,7 +6,7 @@
 
 ### 🛠️ Tech Stack & Tools
 - **Primary Language:** C++ 💻
-- **IDE:** VS Code ⚡
+- **IDE:** VS Community ⚡
 - **Focus:** Problem Solving & Algorithms 🧠
 
 ---
